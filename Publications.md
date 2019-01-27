@@ -1,8 +1,6 @@
-Publication List:
-
 * Combining Temporal Planning with Probabilistic Reasoning for Autonomous Surveillance Missions
 Sara Bernardini, Maria Fox and Derek Long
-Autonomous Robots (AURO) (5-year impact factor: 4.095) , Vol. 41, No. 1, 01.2017, p. 181-203, Springer. 
+Autonomous Robots (AURO) (5-year impact factor: 4.095), Vol. 41, No. 1, 01.2017, p. 181-203, Springer. 
 
 * Deterministic vs Probabilistic Methods for Searching for an Evasive Target
 Sara Bernardini, Maria Fox, Derek Long and Chiara Piacentini
