@@ -1,10 +1,11 @@
 Welcome to the SaTSimulator wiki!
 
+## [Publications](https://github.com/chiarapiacentini/SaTSimulator/wiki/Publications)
 ## Dependencies
 
 The simulator is written in JAVA1.8. Before compiling make sure to have the Java machine installed on your computer.
 
-The simulators depends on some open-source external libraries. For your convenience the necessary jar files are all in the ``libs`` folder:
+The simulator depends on some open-source external libraries. For your convenience the necessary jar files are all in the ``libs`` folder:
 
 - [Graphhopper](https://graphhopper.com): routing libraries
 - [JMapViewer](https://wiki.openstreetmap.org/wiki/JMapViewer): Java component which allows to easily integrate an Open Street Map (OSM) view into a Java application
@@ -39,4 +40,3 @@ javac -classpath "$(pwd)"/src/:"$(pwd)/libs/*":"$(pwd)/libs/osmosis-latest/lib/d
 java -classpath "$(pwd)"/src/:"$(pwd)/libs/*":"$(pwd)/libs/osmosis-latest/lib/default/*"  main.MainAnimation
 
 ```
-
